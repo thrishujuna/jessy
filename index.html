@@ -1,0 +1,364 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf4ff">
+
+  <title>A Little Something for You</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="petal-layer" id="petalLayer"></div>
+  <div class="stars" aria-hidden="true"></div>
+
+  <main>
+
+    <!-- SCREEN 1: WELCOME / ENVELOPE -->
+
+    <section class="screen hero active" id="welcome">
+
+      <div class="eyebrow">
+        A little something, made just for you
+      </div>
+
+      <div class="envelope-wrap">
+
+        <button class="envelope" id="openEnvelope" aria-label="Open envelope">
+
+          <span class="envelope-glow"></span>
+
+          <span class="letter-peek">For you ♡</span>
+
+          <span class="flap"></span>
+
+          <span class="pocket"></span>
+
+          <span class="seal">♥</span>
+
+        </button>
+
+      </div>
+
+      <h1>
+        Someone special<br>
+        <em>has a birthday.</em>
+      </h1>
+
+      <p class="sub">
+        I made a little corner of the universe just for you.
+      </p>
+
+      <button class="primary" id="begin">
+        Open your surprise <span>↗</span>
+      </button>
+
+    </section>
+
+
+    <!-- SCREEN 2: BIRTHDAY REVEAL -->
+
+    <section class="screen reveal" id="reveal">
+
+      <div class="eyebrow">
+        Today, the universe celebrates
+      </div>
+
+      <div class="orbit">
+        ✦ <span>✧</span> ✦
+      </div>
+
+      <p class="script">Happy Birthday</p>
+
+      <h2 id="hisName">Jushwin Joy</h2>
+
+      <p class="sub">
+        My Jessiluuu, Amul baby, Mia Cara and my dearest Bava.
+      </p>
+
+      <button class="primary next" data-next="memories">
+        There's more… <span>↓</span>
+      </button>
+
+    </section>
+
+
+    <!-- SCREEN 3: MEMORIES / PHOTO GALLERY -->
+
+    <section class="screen memories" id="memories">
+
+      <div class="eyebrow">
+        Little moments, big memories
+      </div>
+
+      <h2>
+        Some of my favourite <em>frames.</em>
+      </h2>
+
+      <p class="sub">
+        Our little collection of memories.
+      </p>
+
+      <div class="gallery">
+
+        <figure class="polaroid tilt-left">
+          <img src="photos/photo1.jpg" alt="Jushwin photo 1">
+          <figcaption>My favourite smile 💙</figcaption>
+        </figure>
+
+        <figure class="polaroid tilt-right">
+          <img src="photos/photo2.jpg" alt="Jushwin photo 2">
+          <figcaption>My Jessiluuu 🥹</figcaption>
+        </figure>
+
+        <figure class="polaroid tilt-left">
+          <img src="photos/photo3.jpg" alt="Jushwin photo 3">
+          <figcaption>Simply special ✨</figcaption>
+        </figure>
+
+        <figure class="polaroid tilt-right">
+          <img src="photos/photo4.jpg" alt="Jushwin photo 4">
+          <figcaption>My Bangaram 💙</figcaption>
+        </figure>
+
+        <figure class="polaroid tilt-left">
+          <img src="photos/photo5.jpg" alt="Jushwin photo 5">
+          <figcaption>That look! 😭</figcaption>
+        </figure>
+
+        <figure class="polaroid tilt-right">
+          <img src="photos/photo6.jpg" alt="Jushwin photo 6">
+          <figcaption>Keep shining 🌟</figcaption>
+        </figure>
+
+        <figure class="polaroid tilt-left">
+          <img src="photos/photo7.jpg" alt="Jushwin photo 7">
+          <figcaption>My Amul baby 🫂</figcaption>
+        </figure>
+
+        <figure class="polaroid tilt-right">
+          <img src="photos/photo8.jpg" alt="Jushwin photo 8">
+          <figcaption>One of a kind 💙</figcaption>
+        </figure>
+
+        <figure class="polaroid tilt-left">
+          <img src="photos/photo9.jpg" alt="Jushwin photo 9">
+          <figcaption>Always my Bava ❤️</figcaption>
+        </figure>
+
+      </div>
+
+      <button class="primary next" data-next="letter">
+        A note for you <span>↓</span>
+      </button>
+
+    </section>
+
+
+    <!-- SCREEN 4: LETTER -->
+
+    <section class="screen letter-screen" id="letter">
+
+      <div class="eyebrow">
+        A few things I wanted you to know
+      </div>
+
+      <div class="letter-card">
+
+        <div class="letter-top">
+          A LETTER FOR YOU <span>♡</span>
+        </div>
+
+        <h2>
+          Dear <span id="letterName">Bava</span>,
+        </h2>
+
+        <p id="typedLetter" class="typed"></p>
+
+        <div class="bouquet">
+
+          <div class="real-bouquet">
+
+            <img
+              src="photos/images.jpg"
+              alt="A beautiful bouquet of red roses"
+            >
+
+            <p>
+              A little bouquet, made with love for you. ♡
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <button class="primary next" data-next="music">
+        One more thing… <span>↓</span>
+      </button>
+
+    </section>
+
+
+    <!-- SCREEN 5: MUSIC -->
+
+    <section class="screen music-screen" id="music">
+
+      <div class="eyebrow">
+        A little something from my heart ♡
+      </div>
+
+      <div class="music-disc">
+        <span>♫</span>
+      </div>
+
+      <h2>Songs That Remind Me of You 💙</h2>
+
+      <p class="music-message">
+        Whenever I listen to songs, somehow, you come to my mind.
+        These are the songs that remind me of you the most.
+      </p>
+
+      <!-- SINGLE AUDIO ELEMENT -->
+
+      <audio id="song" preload="metadata">
+        <source
+          src="music/9f824386-7fff-4105-b836-fa606eb1d8ef.mp3"
+          type="audio/mpeg"
+        >
+        Your browser does not support audio playback.
+      </audio>
+
+      <!-- CUSTOM MUSIC PLAYER -->
+
+      <div class="player music-controls">
+
+        <button
+          id="playMusic"
+          class="play-btn"
+          type="button"
+          aria-label="Play music"
+        >
+          ▶
+        </button>
+
+        <div class="audio-progress">
+
+          <span id="currentTime">0:00</span>
+
+          <input
+            type="range"
+            id="seekBar"
+            min="0"
+            max="100"
+            value="0"
+            step="0.1"
+            aria-label="Seek through music"
+          >
+
+          <span id="duration">0:00</span>
+
+        </div>
+
+      </div>
+
+      <p id="musicStatus" class="tiny-note">
+        A little melody, just for you ♡
+      </p>
+
+      <button class="primary next" data-next="final">
+        One last surprise… <span>↓</span>
+      </button>
+
+    </section>
+
+
+    <!-- SCREEN 6: FINAL BIRTHDAY / CAKE -->
+
+    <section class="screen final-screen" id="final">
+
+      <div class="eyebrow">
+        And before you go…
+      </div>
+
+      <div class="birthday-countdown">
+
+        <div id="countdownNumber">3</div>
+
+        <div class="cake-stage">
+
+          <div class="candle-flame" id="candleFlame">
+            🔥
+          </div>
+
+          <div class="cake">
+            🎂
+          </div>
+
+          <div class="smoke" id="candleSmoke">
+            💨
+          </div>
+
+        </div>
+
+        <p id="wishText">
+          Get ready to make a wish, Bava! 💙
+        </p>
+
+      </div>
+
+      <p class="script">Wishing you</p>
+
+      <h2>
+        the happiest<br>
+        <em>birthday.</em>
+      </h2>
+
+      <p class="final-message" id="finalMessage">
+        May this year bring you the kind of happiness that stays,
+        the kind of dreams that come true, and countless reasons
+        to smile. I'm really glad you're in my life.
+      </p>
+
+      <!-- WISH MESSAGE ONLY ON THIS SCREEN -->
+
+      <div class="wish">
+        Make a wish. You deserve it. ✦
+      </div>
+
+      <button class="primary" id="saveCard">
+        Save this birthday card <span>↓</span>
+      </button>
+
+      <button class="text-button" id="restart">
+        Take me through it again ↺
+      </button>
+
+      <p class="tiny-note">
+        Made with care, from miles away. ♡
+      </p>
+
+    </section>
+
+  </main>
+
+
+  <!-- PROGRESS BAR -->
+
+  <div class="progress" id="progress">
+    <span></span>
+  </div>
+
+
+  <!-- JAVASCRIPT -->
+
+  <script src="script.js"></script>
+
+</body>
+</html>
